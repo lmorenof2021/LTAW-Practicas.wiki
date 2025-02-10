@@ -16,7 +16,7 @@
 * **Formación Académica**
     * Título Bachillerato científico
     * Título Educación Secundaria Obligatoria
-    * Actualmente cursando Grado en Ingeniería en Sistemas Audiovisuales y Multimedia
+    * Actualmente cursando Grado en Ingeniería en Sistemas Audiovisuales y Multimedia (2021-Actualidad)
 
 * **Idiomas**
     * Español
