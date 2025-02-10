@@ -1,6 +1,6 @@
 # Bienvenido a mi WIKI!!
 
-![](https://github.com/lmorenof2021/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif)
+![](https://github.com/lmorenof2021/LTAW-Practicas/blob/main/P0/c66a87d967b7773fd940247e8bd7eb36.jpg)
 
 ## Índice 
 * [CV](##CV)
