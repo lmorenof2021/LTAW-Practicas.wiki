@@ -1,5 +1,4 @@
 # Práctica 1. Node.js: Tienda Básica
-## Índice
 
 # DOCUMENTACIÓN TÉCNICA
 He creado una tienda de posters llamada "LA TIENDA DE LOS POSTERS" con javascript en Node.js. Tiene disponibles 4 productos, y cada producto tiene un boton de "Ver más", donde al pulsar, nos llevará a una págin estática en la que aparecerá más información sobre ese producto.
@@ -133,6 +132,10 @@ Para poder acceder a mi tienda online, teiene que seguir los siguientes pasos:
 node tienda.js
 ```
 3. En el navegador tendra que escribir: http://127.0.0.1:8001/
-4. Ahora ya podrá ver la tienda online.
+4. Ahora ya podrá ver la tienda online. Le aparecerán los 4 artículos disponibles, donde en cada uno de ellos podrá pulsar el botón de "Ver más" para acceder a otra página en la que le aparecerá más información sobre ese producto.
+
+# MEJORAS
+Se han hecho las siguientes mejoras:
+1. Se ha hecho un css detallado con mejoras como el movimiento de las letras del nombre de la tienda y de la página de error. Además de la transición al pasar el ratón por encima del producto.
 
 
