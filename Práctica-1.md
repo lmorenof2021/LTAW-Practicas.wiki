@@ -119,6 +119,8 @@ server.listen(PORT, () => {
 
 ## Front-end
 
+![](https://github.com/lmorenof2021/LTAW-Practicas/blob/main/P1/wiki.jpg)
+
 La tienda se ha creado en HTML y el estilo en css (dentro de la carpeta css).
 La página principal está hecha en index.html, la página de cada producto recibe el nombre de producto1.html, producto2.html, producto3.html y producto4.html; y la página de error se encuentra en pag_error.html.
 Todas las imágenes se encuentran dentro de la carpeta imagenes.
