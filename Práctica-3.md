@@ -26,15 +26,12 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 * Mostrar los usuarios que están conectados
 * Mensajes directos entre usuarios
 
-# Manual de usuario
-
-
-
-
-# DOCUMENTACIÓN TÉCNICA
-He creado un chat con websockets en node.js.
+## Documentación técnica
+He creado un chat con websockets en node.js. Diferentes usuarios se podrán ir conectando al chat y hablar entre ellos. Cada vez que se conecte un usuario se le dará la bienvenida y el resto de usuarios ya conectados recibirán un mensaje indicando que alguien nuevo se ha unido. Hay una serie de comandos que manejará el servidor. Cuando un usuario escribe uno de estos comandos _/help_, _/list_, _/hello_ y _/date_, solo a ese usuario le aparecerá el comando que ha enviado y su respuesta del servidor. Si se escribe otro comando que no esté en la lista, saldrá un mensaje de comando incorrecto.
 
 ## Módulos
+Se ha usado la biblioteca **socket.io** para el intercambio de datos entre clientes y servidor. Además, se ha usado el paquete **express** de Node.
+Las dependencias usadas son:
 ```
 {
   "dependencies": {
