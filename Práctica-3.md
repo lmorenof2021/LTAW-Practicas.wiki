@@ -41,3 +41,34 @@ Las dependencias usadas son:
   }
 }
 ```
+## Mejoras implementadas
+Se ha implementado la mejora de _Usuario escribiendo..._.
+Para ello se ha implementado en el **servidor** lo siguiente:
+```
+//--Evento cuando un usuario está escribiendo
+  socket.on('typing', () => {
+    socket.broadcast.emit('userTyping'); 
+  });
+```
+En el **cliente**:
+```
+/--Emitir que estás escribiendo
+msg_entry.addEventListener('input', () => {
+  socket.emit('typing');
+});
+```
+```
+//--Recibir evento typing para cuando alguien está escribiendo
+socket.on('userTyping', () => {
+  typingDiv.style.display = 'block';
+
+  clearTimeout(window.typingTimeout);
+  window.typingTimeout = setTimeout(() => {
+    typingDiv.style.display = 'none';
+  }, 1500);
+});
+```
+Y se ha tenido que añadir en el **HTML**:
+```
+<div id="typingIndicator" style="display: none;">Usuario escribiendo...</div>
+```  
